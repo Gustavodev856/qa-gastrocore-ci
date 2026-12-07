@@ -1,7 +1,7 @@
 
 # QA E2E - GastroCore
 
-![QA E2E](https://github.com/Gustavodev856/qa-gastrocore-ci/actions/workflows/qa-e2e.yml/badge.svg?branch=main)
+[![QA E2E](https://github.com/Gustavodev856/qa-gastrocore-ci/actions/workflows/qa-e2e.yml/badge.svg?branch=main)](https://github.com/Gustavodev856/qa-gastrocore-ci/actions)
 
 Automação de testes End-to-End (E2E) utilizando Playwright e GitHub Actions para validar funcionalidades do GastroCore ERP.
 
